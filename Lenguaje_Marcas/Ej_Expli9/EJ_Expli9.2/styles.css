@@ -1,0 +1,108 @@
+body {
+    margin: 0;
+    
+}
+#Título {
+    background: linear-gradient(to right, #172554, #2563eb);
+    color:white;
+    text-align: center;
+    padding: 15px;
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    margin: 0;
+}
+#subtitulo {
+    background-color: darkblue;
+    color:white;
+    text-align: center;
+    top: 60px;
+    width: 100%;
+    z-index: 99;
+    margin: 21px;
+}
+#subtitulo-container {
+    margin-top: 67px;
+    background-color: darkblue;
+    text-align: center;
+    color:white;
+    padding: 60px;
+}
+h2{
+    font-size: 35px;
+    text-shadow: 3px 3px 5px black
+}
+#descripcion {
+    background-color: darkblue;
+    color:white;
+    text-align: center;
+
+
+}
+#Ver_productos {
+    border-radius: 20px;
+    display: inline;
+    padding: 10px;
+    background-color: #2563eb;
+    transition: background-color 2s, transform 2s;
+}
+#Ver_productos:hover {
+    background-color: #f97316;;
+    transform: scale(1.2);
+    cursor:pointer
+}
+#cascos{
+    
+    background-color: white;
+    display: grid;
+    padding: 20px;
+    border-radius: 20px;
+}
+
+#Cascos{
+    image-rendering: pixelated;
+    height: 200px;
+    width: 200px;
+}
+#Comprar1{
+    border-radius: 20px;
+    display: inline;
+    padding: 10px;
+    background-color: #2563eb;
+    color: white;
+    transition: background-color 0.2s, transform 0.2s;
+}
+#Comprar1:hover {
+    background-color: #f97316;;
+    transform: scale(1.1);
+    cursor:pointer;
+}
+
+#Comprar2{
+    border-radius: 20px;
+    display: inline;
+    padding: 10px;
+    background-color: #2563eb;
+    color: white;
+    transition: background-color 0.2s, transform 0.2s;
+}
+#Comprar2:hover {
+    background-color: #f97316;;
+    transform: scale(1.1);
+    cursor:pointer;
+}
+
+#comprar3{
+    border-radius: 20px;
+    display: inline;
+    padding: 10px;
+    background-color: #2563eb;
+    color: white;
+    transition: background-color 0.2s, transform 0.2s;
+}
+#comprar3:hover {
+    background-color: #f97316;;
+    transform: scale(1.1);
+    cursor:pointer;
+}

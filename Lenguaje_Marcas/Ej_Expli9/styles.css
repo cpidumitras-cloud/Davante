@@ -1,0 +1,119 @@
+body{
+    margin-bottom: 1000px;
+}
+#p1{
+    position: static;
+}
+#p2{
+    position: relative;
+    top: 60px;
+    left: 160px;
+}
+#p3{
+    position: absolute;
+    top: 60px;
+    left: 160px;
+}
+#p4{
+    position: fixed;
+    top: 60px;
+    left: 250px;
+}
+#p5{
+    position: absolute;
+    background-color: aqua;
+    top: 100px;
+    left: 300px;
+    z-index: 10;
+}
+#p6{
+    position: absolute;
+    background-color: blue;
+    top: 100px;
+    left: 330px;
+    z-index: 9;
+}
+#p7{
+    clear: right;
+}
+#p8{
+    background-color: chocolate;
+    display: inline;
+    /*border-top-right-radius: 20px;*/
+    border-radius: 20px;
+    padding: 10px;
+    box-shadow: 5px 5px 10px rgba(255, 0, 0, 0.3);
+}
+#p9{
+    text-shadow: 10px 10px 1px rgba(0, 0, 0, 0.3);
+
+}
+#p10{
+    opacity: 0.5;
+}
+#p11{
+    background: linear-gradient(to right, aqua, green);
+    display: inline;
+    border-radius: 20px;
+    padding: 10px;
+}
+#p12{
+    border-radius: 20px;
+    display: inline;
+    padding: 10px;
+    background: radial-gradient(circle, yellow, red);
+}
+/*
+#p13{
+
+}
+*/
+#imagen{
+    float: right;
+    margin-right: 10px;
+}
+#div1{
+    background-color: aqua;
+    width: 100px;
+    height: 100px;
+    position: relative;
+    transform: translate(100px, 100px) rotate(45deg);
+    animation-name: myAnimation2;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+@keyframes myAnimation1 {
+    from{
+        background-color: red;
+    }
+    to{
+        background-color: yellow;
+    }
+}
+@keyframes myAnimation2 {
+    0%{background-color: red;}
+    25%{background-color: yellow;}
+    50%{background-color: blue;}
+    75%{background-color: green;}
+    100%{background-color: red;}
+}
+@keyframes myAnimation3{
+    0%{background-color: red; transform: translate(0px, 0px);}
+    25%{background-color: yellow; transform: translate(200px, 0px);}
+    50%{background-color: blue; transform: translate(200px, 200px);}
+    75%{background-color: green; transform: translate(0px, 200px);}
+    100%{background-color: red; transform: translate(0px, 0px);}
+}
+#div2{
+    width: 100px;
+    height: 100px;
+    position: relative;
+    background-color: red;
+    transform:  translate(1000px, 2000px);
+    animation-name: myAnimation3;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+}
+#div3{
+
+}
