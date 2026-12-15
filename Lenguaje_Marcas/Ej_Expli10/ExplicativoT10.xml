@@ -1,4 +1,6 @@
 <?xml version = "1.0" encoding = "UTF-8"?>
+<?xml-stylesheet href="styles.css" type="text/css?"
+<!DOCTYPE biblioteca SYSTEM "./reglas.dtd"
 <biblioteca>
     <libro id="libro_1">
         <titulo>Harry Potter y la piedra filosofal</titulo>
