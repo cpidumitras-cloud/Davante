@@ -1,0 +1,13 @@
+<?xml version = "1.0" encoding = "UTF-8"?>
+<biblioteca>
+    <libro id="libro_1">
+        <titulo>Harry Potter y la piedra filosofal</titulo>
+        <portada>Diseño nigger</portada>
+        <precio>&precioBase;</precio>
+    </libro>
+
+    <libro id="libro_2"></titulo>
+        <titulo id="og">Don Quijote de la Mancha</titulo>
+        <paginas>400</paginas>
+        <precioConIva>23.50€</precioConIva>
+</biblioteca>

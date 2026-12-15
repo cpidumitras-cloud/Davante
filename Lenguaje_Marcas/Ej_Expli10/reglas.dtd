@@ -1,0 +1,12 @@
+<!ELEMENT biblioteca (libro*)>
+<!ELEMENT libro (titulo, paginas?,portada*,(precio|precioConIva))>
+<ELEMENT titulo (#PCDATA)>
+<ELEMENT paginas (#PCDATA)>
+<ELEMENT portada (#PCDATA)>
+<ELEMENT precio (#PCDATA)>
+<ELEMENT precioConIva (#PCDATA)>
+
+<!ATTLIST libro id ID #REQUIRED>
+<!ATTLIST titulo id ID #IMPLIED>
+
+<!ENTITY precioBase "19.99€">
