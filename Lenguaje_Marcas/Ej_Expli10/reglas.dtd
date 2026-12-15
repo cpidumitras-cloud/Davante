@@ -1,4 +1,6 @@
 <!ELEMENT biblioteca (libro*)>
+<!ELEMENT biblioteca ANY>
+<!ELEMENT biblioteca EMPTY>
 <!ELEMENT libro (titulo, paginas?,portada*,(precio|precioConIva))>
 <ELEMENT titulo (#PCDATA)>
 <ELEMENT paginas (#PCDATA)>
