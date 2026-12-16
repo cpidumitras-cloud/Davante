@@ -1,0 +1,103 @@
+<mxfile host="Electron" agent="5.0">
+  <diagram id="diagrama-estados-videojuego" name="Diagrama de Estados - Videojuego">
+    <mxGraphModel dx="1414" dy="880" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1200" pageHeight="800" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="init" parent="1" style="ellipse;html=1;shape=startState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="60" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="state_menu" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontStyle=1;fontSize=13;fontColor=#1D2530;" value="Menú principal" vertex="1">
+          <mxGeometry height="70" width="140" x="160" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="state_config" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#DAE8FC;strokeColor=#6C8EBF;fontStyle=1;fontSize=13;fontColor=#1D2530;" value="Configuración" vertex="1">
+          <mxGeometry height="70" width="140" x="160" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="state_jugando" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#FFF2CC;strokeColor=#D6B656;fontStyle=1;fontSize=13;fontColor=#1D2530;" value="Jugando" vertex="1">
+          <mxGeometry height="70" width="140" x="420" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="state_pausa" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#FFF2CC;strokeColor=#D6B656;fontStyle=1;fontSize=13;fontColor=#1D2530;" value="Pausa" vertex="1">
+          <mxGeometry height="70" width="140" x="420" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="state_gameover" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#F8CECC;strokeColor=#B85450;fontStyle=1;fontSize=13;fontColor=#1D2530;" value="Game Over" vertex="1">
+          <mxGeometry height="70" width="140" x="680" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="state_victoria" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#D5E8D4;strokeColor=#82B366;fontStyle=1;fontSize=13;fontColor=#1D2530;" value="Victoria" vertex="1">
+          <mxGeometry height="70" width="140" x="680" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="state_cerrado" parent="1" style="rounded=1;whiteSpace=wrap;html=1;arcSize=20;fillColor=#E1D5E7;strokeColor=#9673A6;fontStyle=1;fontSize=13;fontColor=#1D2530;" value="Juego cerrado" vertex="1">
+          <mxGeometry height="70" width="140" x="930" y="225" as="geometry" />
+        </mxCell>
+        <mxCell id="final" parent="1" style="ellipse;html=1;shape=endState;fillColor=#000000;strokeColor=#000000;" value="" vertex="1">
+          <mxGeometry height="30" width="30" x="1120" y="245" as="geometry" />
+        </mxCell>
+        <mxCell id="t_init_menu" edge="1" parent="1" source="init" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="state_menu" value="Abrir juego">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t_menu_config" edge="1" parent="1" source="state_menu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="state_config" value="Acceder a configuración">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="180" />
+              <mxPoint x="200" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_config_menu" edge="1" parent="1" source="state_config" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="state_menu" value="Salir / Volver">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="260" y="180" />
+              <mxPoint x="260" y="180" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_menu_jugando" edge="1" parent="1" source="state_menu" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="state_jugando" value="Iniciar partida">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="240" />
+              <mxPoint x="360" y="240" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_jugando_menu" edge="1" parent="1" source="state_jugando" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="state_menu" value="Abandonar partida">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="360" y="280" />
+              <mxPoint x="360" y="280" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_jugando_pausa" edge="1" parent="1" source="state_jugando" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="state_pausa" value="Pausar juego">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="460" y="170" />
+              <mxPoint x="460" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_pausa_jugando" edge="1" parent="1" source="state_pausa" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="state_jugando" value="Reanudar partida">
+          <mxGeometry relative="1" as="geometry">
+            <Array as="points">
+              <mxPoint x="520" y="170" />
+              <mxPoint x="520" y="170" />
+            </Array>
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="t_jugando_gameover" edge="1" parent="1" source="state_jugando" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#B85450;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="state_gameover" value="Perder">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t_jugando_victoria" edge="1" parent="1" source="state_jugando" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#82B366;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="state_victoria" value="Ganar">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t_gameover_cerrado" edge="1" parent="1" source="state_gameover" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="state_cerrado" value="Salir del juego">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t_victoria_cerrado" edge="1" parent="1" source="state_victoria" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;fontSize=11;labelBackgroundColor=#FFFFFF;" target="state_cerrado" value="Salir del juego">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="t_cerrado_final" edge="1" parent="1" source="state_cerrado" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#333333;strokeWidth=1.5;endArrow=block;endFill=1;" target="final" value="">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
