@@ -2,11 +2,6 @@ import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
 
-/**
- * Proyecto Biblioteca - Versión 4.0
- * Basado en la Captura 4 del temario de JAVA.
- * Implementa el mecanismo de Interfaces: Interfaz Notificable y Autenticable implementada por Persona.
- */
 public class Biblioteca_v4 {
     public static void main(String[] args) {
         System.out.println("=== DEMOSTRACIÓN BIBLIOTECA VERSIÓN 4.0 (INTERFACES) ===");
