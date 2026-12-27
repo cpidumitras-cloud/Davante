@@ -1,13 +1,6 @@
 import java.util.ArrayList;
 import java.util.List;
 import java.util.Objects;
-
-/**
- * Proyecto Biblioteca - Versión 3.0
- * Basado en la Captura 3 del temario de JAVA.
- * Implementa Abstracción: Persona (clase abstracta con método abstracto consultarLibros),
- * desarrollo de consultarLibros en Usuario y Trabajador, y la clase gestora Biblioteca.
- */
 public class Biblioteca_v3 {
     public static void main(String[] args) {
         System.out.println("=== DEMOSTRACIÓN BIBLIOTECA VERSIÓN 3.0 (ABSTRACCIÓN) ===");
