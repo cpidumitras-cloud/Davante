@@ -1,12 +1,5 @@
 import java.util.Objects;
-
-/**
- * Proyecto Biblioteca - Versión 1.0
- * Basado en la Captura 1 del temario de JAVA.
- * Implementa las clases básicas (Libro, Usuario, Préstamo) con constructores
- * (por defecto, con parámetros, de copia), getters/setters, toString y equals.
- */
-public class Biblioteca_v1 {
+public class Biblioteca {
     public static void main(String[] args) {
         System.out.println("=== DEMOSTRACIÓN BIBLIOTECA VERSIÓN 1.0 ===");
 
