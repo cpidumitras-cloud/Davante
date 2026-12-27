@@ -1,10 +1,4 @@
 import java.util.Objects;
-
-/**
- * Proyecto Biblioteca - Versión 2.0
- * Basado en la Captura 2 del temario de JAVA.
- * Implementa el mecanismo de Herencia: Persona (Padre), Usuario y Trabajador (Hijos).
- */
 public class Biblioteca_v2 {
     public static void main(String[] args) {
         System.out.println("=== DEMOSTRACIÓN BIBLIOTECA VERSIÓN 2.0 (HERENCIA) ===");
